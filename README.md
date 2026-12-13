@@ -4,8 +4,8 @@
 
 <div align="left">
 
-[![Status](https://img.shields.io/badge/Status-Studying-52719d?style=for-the-badge&labelColor=1a1a1a&logoColor=white)]()
-[![License](https://img.shields.io/badge/License-MIT-0f766e?style=for-the-badge&labelColor=1a1a1a&logoColor=white)]()
+[![Status](https://img.shields.io/badge/Status-Studying-c2410c?style=for-the-badge&labelColor=161616&logoColor=white)]()
+[![License](https://img.shields.io/badge/License-MIT-2a2a2a?style=for-the-badge&labelColor=161616&logoColor=white)]()
 
 </div>
 
